@@ -11,18 +11,17 @@ LoginResult is an enum class containing:
 * `NeedEmail` - need confirmation from mail
 * `TooManyFailedLogins` - many failed logins
 
-# LoginResult
+# LinkResult
 
-LoginResult is an enum class containing:
+LinkResult is an enum class containing:
 
-* `LoginOkay` - user is authorized
-* `GeneralFailure` - error login
-* `BadRSA`
-* `BadCredentials`
-* `NeedCaptcha` - need confirmation code from the picture
-* `Need2FA` - need confirmation from Steam Guard
-* `NeedEmail` - need confirmation from mail
-* `TooManyFailedLogins` - many failed logins
+* `MustProvidePhoneNumber` - no phone number on the account
+* `MustRemovePhoneNumber` - a phone number is already on the account
+* `MustConfirmEmail` - user need to click link from confirmation email
+* `AwaitingFinalization` - must provide an SMS code
+* `GeneralFailure` - general failure
+* `AuthenticatorPresent`
+
 
 # FinalizeResult
 
