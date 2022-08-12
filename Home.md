@@ -1,7 +1,7 @@
 # Connection
 
 Currently there are only two types of connection:
-- [DLL](https://github.com/MaximKolpak/steam-auth/releases/tag/1.0)
+- [DLL](https://github.com/AN0NCER/steam-lib/releases)
 - [Project reference ](https://docs.microsoft.com/en-us/dotnet/core/tutorials/library-with-visual-studio?pivots=dotnet-6-0#add-a-project-reference)
 
 The connection is made in the following way:
@@ -11,7 +11,7 @@ The connection is made in the following way:
 
 To work with Steam Guard and confirm trades, you need to log in for further actions.
 
-For this we use the class [`UserLogin`](https://github.com/MaximKolpak/steam-auth/blob/standart/SteamAuth/UserLogin.cs)
+For this we use the class `UserLogin`
 
 `new UserLogin(username:string, password:string)`
 
@@ -91,7 +91,7 @@ if(response == LoginResult.NeedEmail)
 }
 ```
 
-Function `DoLogin()` which is used in the class `UserLogin` returns parameter [`LoginResult`](https://github.com/MaximKolpak/steam-auth/wiki/LoginResult)
+Function `DoLogin()` which is used in the class `UserLogin` returns parameter [`LoginResult`](https://github.com/AN0NCER/steam-lib/wiki/Result#loginresult)
 
 `LoginResult response = login.DoLogin();`
 
@@ -129,7 +129,7 @@ while ((response = login.DoLogin()) != LoginResult.LoginOkay)
 
 After `LoginResult` returned `LoginOkay`, you can connect **Steam Guard** to this account with saving the cipher key.
 
-To do this, you need to use the [`AuthenticatorLinker`](https://github.com/MaximKolpak/steam-auth/blob/main/SteamAuth/AuthenticatorLinker.cs) class.
+To do this, you need to use the `AuthenticatorLinker` class.
 
 When the class is initialized, the `login.Session` argument is passed.
 
@@ -154,7 +154,7 @@ Can be executed after [`Login`](/MaximKolpak/steam-auth/wiki#login)
 
 Function **`linker.AddAuthenticator();`** tries to connect **Steam Guard** to the account if possible. 
 
-Function returns [**`AuthenticatorLinker.LinkResult`**](https://github.com/MaximKolpak/steam-auth/wiki/LinkResult).
+Function returns [**`AuthenticatorLinker.LinkResult`**](https://github.com/AN0NCER/steam-lib/wiki/Result#linkresult).
 
 ```cs
 AuthenticatorLinker.LinkResult result = linker.AddAuthenticator();
@@ -190,7 +190,7 @@ Function **`linker.FinalizeAddAuthenticator(smscode);`** confirms the account.
 
 The phone number specified in **Steam** should receive a code that must be specified in **`smscode`**
 
-Function returns [**`AuthenticatorLinker.FinalizeResult`**](https://github.com/MaximKolpak/steam-auth/wiki/FinalizeResult).
+Function returns [**`AuthenticatorLinker.FinalizeResult`**](https://github.com/AN0NCER/steam-lib/wiki/Result#finalizeresult).
 
 ```cs
 AuthenticatorLinker.FinalizeResult result = linker.FinalizeAddAuthenticator(smscode);
