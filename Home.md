@@ -1,8 +1,9 @@
 # Connection
 
-Currently there are only two types of connection:
+Currently there are connection:
 - [DLL](https://github.com/AN0NCER/steam-lib/releases)
 - [Project reference ](https://docs.microsoft.com/en-us/dotnet/core/tutorials/library-with-visual-studio?pivots=dotnet-6-0#add-a-project-reference)
+- [Nuget](https://www.nuget.org/packages/SteamAuthStandart/)
 
 The connection is made in the following way:
 `import SteamAuth;`
