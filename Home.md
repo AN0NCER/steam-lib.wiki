@@ -6,7 +6,7 @@ Currently there are connection:
 - [Nuget](https://www.nuget.org/packages/SteamAuthStandart/)
 
 The connection is made in the following way:
-`import SteamAuth;`
+`import SteamAuthStandart;`
 
 # Authorization
 
