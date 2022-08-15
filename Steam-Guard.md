@@ -9,4 +9,4 @@ To use the **Steam Guard** functions, we need to read the **session** `(linker.L
 > File.WriteAllText(fileName, sgFile);
 > ```
 
-##Load Session
+## Load Session
