@@ -10,3 +10,13 @@ To use the **Steam Guard** functions, we need to read the **session** `(linker.L
 > ```
 
 ## Load Session
+
+```cs
+
+//Read all Text File
+string content = File.ReadAllText(fileName);
+
+//Deserialize content from file
+SteamGuardAccount Guard = JsonConvert.DeserializeObject<SteamGuardAccount>(content);
+
+```
