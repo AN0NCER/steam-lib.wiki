@@ -11,6 +11,8 @@ To use the **Steam Guard** functions, we need to read the **session** `(linker.L
 
 ## Load Session
 
+We will use [**Newtonsoft.Json**](https://github.com/JamesNK/Newtonsoft.Json) to turn from text into class **`SteamGuardAccount`**
+
 ```cs
 
 //Read all Text File
@@ -20,3 +22,7 @@ string content = File.ReadAllText(fileName);
 SteamGuardAccount Guard = JsonConvert.DeserializeObject<SteamGuardAccount>(content);
 
 ```
+
+> The **``SteamGuardAccount``** class is used to work with **Steam Guard**. All further actions will be performed in this class.
+
+# List Functions
