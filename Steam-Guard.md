@@ -44,3 +44,17 @@ SteamGuardAccount Guard = JsonConvert.DeserializeObject<SteamGuardAccount>(conte
 | [`GenerateConfirmationURL`]() | `string tag = "conf"` | `string` |
 | [`GenerateConfirmationQueryParams`]() | `string tag` | `string` |
 | [`GenerateConfirmationQueryParamsAsNVC`]() | `string tag` | `NameValueCollection` |
+
+## DeactivateAuthenticator
+
+Removes the Steam authenticator from the user's account. (You will need to delete the session file)
+
+```cs
+
+bool answer = Guard.DeactivateAuthenticator();
+
+//If the authenticator is deleted, then delete the file with the session
+if(answer)
+     File.Delete(fileName);
+
+```
