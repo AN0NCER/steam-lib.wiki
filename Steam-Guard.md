@@ -58,3 +58,14 @@ if(answer)
      File.Delete(fileName);
 
 ```
+
+## GenerateSteamGuardCode
+
+Generates a secret code for Steam. Returns generated code
+
+```cs
+
+string code = Guard.GenerateSteamGuardCode();
+Console.WriteLine(code);
+
+```
