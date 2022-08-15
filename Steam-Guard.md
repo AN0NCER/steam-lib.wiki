@@ -29,8 +29,8 @@ SteamGuardAccount Guard = JsonConvert.DeserializeObject<SteamGuardAccount>(conte
 
 | Function Names | Arguments | Result | Description |
 | ------ | ------ | ------ | ------ |
-| [`DeactivateAuthenticator`]() | `int scheme = 2` | `bool` |
-| [`GenerateSteamGuardCode`]() |  | `string` |
+| [`DeactivateAuthenticator`]() | `int scheme = 2` | `bool` | Removes the Steam authenticator from the user's account. (You will need to delete the session file) |
+| [`GenerateSteamGuardCode`]() |  | `string` | Generates a secret code for Steam |
 | [`GenerateSteamGuardCodeForTime`]() | `long time` | `string` |
 | [`FetchConfirmations`]() |  | `Confirmation[]` |
 | [`FetchConfirmationsAsync`]() |  | `Task<Confirmation[]>` |
