@@ -26,3 +26,21 @@ SteamGuardAccount Guard = JsonConvert.DeserializeObject<SteamGuardAccount>(conte
 > The **``SteamGuardAccount``** class is used to work with **Steam Guard**. All further actions will be performed in this class.
 
 # List Functions
+
+| Function Names | Arguments | Result | Description |
+| ------ | ------ | ------ | ------ |
+| [`DeactivateAuthenticator`]() | `int scheme = 2` | `bool` |
+| [`GenerateSteamGuardCode`]() |  | `string` |
+| [`GenerateSteamGuardCodeForTime`]() | `long time` | `string` |
+| [`FetchConfirmations`]() |  | `Confirmation[]` |
+| [`FetchConfirmationsAsync`]() |  | `Task<Confirmation[]>` |
+| [`GetConfirmationTradeOfferID`]() | `Confirmation conf` | `long` |
+| [`AcceptMultipleConfirmations`]() | `Confirmation[] confs` | `bool` |
+| [`DenyMultipleConfirmations`]() | `Confirmation[] confs` | `bool` |
+| [`AcceptConfirmation `]() | `Confirmation conf` | `bool` |
+| [`DenyConfirmation`]() | `Confirmation conf` | `bool` |
+| [`RefreshSession`]() |  | `bool` |
+| [`RefreshSessionAsync`]() |  | `Task<bool>` |
+| [`GenerateConfirmationURL`]() | `string tag = "conf"` | `string` |
+| [`GenerateConfirmationQueryParams`]() | `string tag` | `string` |
+| [`GenerateConfirmationQueryParamsAsNVC`]() | `string tag` | `NameValueCollection` |
