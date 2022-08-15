@@ -25,7 +25,7 @@ SteamGuardAccount Guard = JsonConvert.DeserializeObject<SteamGuardAccount>(conte
 
 > The **``SteamGuardAccount``** class is used to work with **Steam Guard**. All further actions will be performed in this class.
 
-# List Functions
+# Functions List
 
 | Function Names | Arguments | Result | Description |
 | ------ | ------ | ------ | ------ |
